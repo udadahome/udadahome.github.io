@@ -46,5 +46,41 @@
     "price": "159,900원",
     "category": "수납",
     "image_url": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-562110961250432.jpg"
+  },
+  "https://link.coupang.com/a/jzvoaEEj5E": {
+    "name": "폴리보이 오가닉 마루 케어 1L",
+    "price": "13,900원",
+    "category": "청소",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/746730128727485-a11bef59-ab99-4646-9e72-3f98cc406c0a.jpg"
+  },
+  "https://link.coupang.com/a/jzu6tL7WcS": {
+    "name": "폴리보이 더스트 스탑 스프레이",
+    "price": "10,900원",
+    "category": "청소",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/43294648082841-9404b255-65fa-405d-9f30-57b87724d34e.jpg"
+  },
+  "https://link.coupang.com/a/jzvqD9nH2G": {
+    "name": "스카치브라이트 더블액션 막대걸레",
+    "price": "23,420원",
+    "category": "청소",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2018/04/19/16/5/e781b525-d39b-4642-80a7-9c7a6fde74ef.jpg"
+  },
+  "https://link.coupang.com/a/jzvzsUhdlI": {
+    "name": "스카치브라이트 정전기 청소포 150매",
+    "price": "13,510원",
+    "category": "청소",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/39645535821192-f00e0ca5-348f-4a21-8065-68c428d6c9f0.jpg"
+  },
+  "https://link.coupang.com/a/jzu9OAPAC4": {
+    "name": "모스트픽 니트릴 고무장갑",
+    "price": "6,000원",
+    "category": "주방",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/328873471338164-0d60db35-7dec-41b1-8926-a5116be312b1.jpg"
+  },
+  "https://link.coupang.com/a/jzvmvrfx5o": {
+    "name": "스텐 도어 후크 집게 4개",
+    "price": "5,800원",
+    "category": "주방",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/dild5jnk/ed741a28773c43beb8cd9a7bcc49f49f.jpg"
   }
 }
