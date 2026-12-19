@@ -82,5 +82,53 @@
     "price": "5,800원",
     "category": "주방",
     "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/dild5jnk/ed741a28773c43beb8cd9a7bcc49f49f.jpg"
+  },
+  "https://link.coupang.com/a/jBScCkKMO4": {
+    "name": "디어커스 길이조절 피니셔 스퀴지",
+    "price": "18,900원",
+    "category": "청소",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/05/12/16/5/31fba7d1-a372-489f-a000-0705624f8851.jpg"
+  },
+  "https://link.coupang.com/a/jBSeAqxvBA": {
+    "name": "이지드롭 변기클리너 핸들 + 리필 36개입",
+    "price": "13,900원",
+    "category": "청소",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1755975197934011-8a6a7ff7-f692-4a8a-bef8-90ffa3d64dc9.jpg"
+  },
+  "https://link.coupang.com/a/jBSgdPAVAy": {
+    "name": "브레프 파워 욕실세정제 500ml 2개",
+    "price": "7,700원",
+    "category": "청소",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5929/78071f9e5ffca8702b5ff78d70d799c91d763ab04c0c9a91442abbf9f417.jpg"
+  },
+  "https://link.coupang.com/a/jBSiA3EiNU": {
+    "name": "코멧 접이식 대야 중형",
+    "price": "3,290원",
+    "category": "청소",
+    "image_url": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/685653181389374-78e328e7-1d87-47f5-98b3-3f316337a1dd.jpg"
+  },
+  "https://ozip.me/TM0Q4i2?af": {
+    "name": "바이칸 테이블솔",
+    "price": "14,300원",
+    "category": "청소",
+    "image_url": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/17921724/1742878009559.jpg"
+  },
+  "https://ozip.me/uxx3qhP?af": {
+    "name": "바이칸 핸드 욕실 스퀴지",
+    "price": "20,900원",
+    "category": "청소",
+    "image_url": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-355578816061568.jpg"
+  },
+  "https://ozip.me/HYgO4UK?af": {
+    "name": "바이칸 자루솔(중)",
+    "price": "8,800원",
+    "category": "청소",
+    "image_url": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/17921724/1751520265374.jpg"
+  },
+  "https://ozip.me/UXUJoWd?af": {
+    "name": "무타공 스텐 욕실 세면대 선반",
+    "price": "19,900원",
+    "category": "수납",
+    "image_url": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-526476633313408.jpg"
   }
 }
